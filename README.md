@@ -19,8 +19,8 @@
   <img src="screenshots/files-window-light.webp" alt="Keepbay 的文件管理界面" />
 </picture>
 
-> [!IMPORTANT]
-> Keepbay 目前处于内测阶段（1.0.0-beta），功能和界面还会调整。用于存放重要资料前，请先做好备份。
+> [!NOTE]
+> Keepbay 1.0 正式版已发布，支持 Linux（x86_64、arm64）的安装包和 Docker。用于存放重要资料前，建议先做好备份。
 
 ## 在线演示
 
@@ -77,7 +77,7 @@
 ```yaml
 services:
   keepbay:
-    image: 0xxb/keepbay:<版本>   # 修改：最新的版本号，见本仓库的 Releases
+    image: 0xxb/keepbay:latest
     container_name: keepbay
     restart: unless-stopped
     ports:
@@ -112,10 +112,11 @@ sudo docker logs keepbay    # 日志中有首次设置的令牌
 | 家庭成员 | 最多 2 人（含所有者） | 不限 |
 | 按意思搜索文档和照片、搜照片里的文字 | — | ✓ |
 | 认识的人和宠物 | — | ✓ |
-| 重要日期提醒、收件箱自动整理、AI 标签、AI 桌面 | — | ✓ |
+| 工作流、重要日期提醒、AI 标签、AI 桌面 | — | ✓ |
+| 敏感级别、外部智能体（MCP） | — | ✓ |
 | 远程文件夹（S3、WebDAV、SFTP） | — | ✓ |
 
-专业版 ¥199，永久使用，含 1 年更新，每个授权可用于 3 台设备。专业版将在 1.0.0 正式版发布时开始销售。
+专业版 ¥199，永久使用，含 1 年更新，每个授权可用于 3 台设备，在[授权中心](https://huohuastudio.com/products/keepbay)购买。
 
 新安装的 Keepbay 可以免费试用专业版 7 天：在「系统设置 › 授权」中点「开启 7 天试用」，不需要注册帐号。价格和授权方式见[专业版](https://keepbay.app/docs/pro)。
 
