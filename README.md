@@ -19,9 +19,6 @@
   <img src="screenshots/files-window-light.webp" alt="Keepbay 的文件管理界面" />
 </picture>
 
-> [!NOTE]
-> Keepbay 1.0 正式版已发布，支持 Linux（x86_64、arm64）的安装包和 Docker。用于存放重要资料前，建议先做好备份。
-
 ## 在线演示
 
 打开 [demo.keepbay.app](https://demo.keepbay.app)，用下面的帐号登录。演示站每小时恢复一次，可以随意操作。
